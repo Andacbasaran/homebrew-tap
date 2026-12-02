@@ -1,6 +1,6 @@
 cask "litebox" do
-  version "0.5.3"
-  sha256 "d0a4f6aed9ed572cc06fb5ff74685f1000c146862f2baa38dfc1dcc0fc89739e"
+  version "0.5.4"
+  sha256 "7233014afa9d6b88ee75de271afd3c0adf5310036e0e343c373d3241e8e71317"
 
   url "https://github.com/Andacbasaran/LiteBox/releases/download/v#{version}/LiteBox-v#{version}-macOS-arm64.dmg"
   name "LiteBox"
