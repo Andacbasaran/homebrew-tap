@@ -26,7 +26,7 @@ cask "litebox" do
 
   caveats <<~EOS
     LiteBox is an open-source, ad-hoc signed macOS app.
-    To avoid a macOS Gatekeeper warning on first launch, install with:
-      brew install --cask --no-quarantine andacbasaran/tap/litebox
+    If macOS Gatekeeper warns on first launch, run:
+      xattr -dr com.apple.quarantine /Applications/LiteBox.app
   EOS
 end
