@@ -1,9 +1,8 @@
 cask "litebox" do
   version "0.3.0"
-  sha256 "e0fc1081e7e7e34d618908de4d8e6be3fdb30ab962f71185562ea382f8ccd253"
+  sha256 "16a748e577dbc214b82e672bb592afa29b2d86f10483b80cde0cf2afcefe5470"
 
-  url "https://github.com/Andacbasaran/LiteBox/releases/download/v#{version}/LiteBox-v#{version}-macOS-arm64.dmg",
-      verified: "github.com/Andacbasaran/LiteBox/"
+  url "https://github.com/Andacbasaran/LiteBox/releases/download/v#{version}/LiteBox-v#{version}-macOS-arm64.dmg"
   name "LiteBox"
   desc "Zero-VM, ultra-low-RAM native macOS Docker alternative"
   homepage "https://litebox.andacbasaran.com/"
@@ -13,7 +12,7 @@ cask "litebox" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "LiteBox.app"
