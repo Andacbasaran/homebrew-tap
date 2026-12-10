@@ -1,9 +1,9 @@
 cask "litebox" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.7.1"
-  sha256 arm:   "dad1c5446f78692cd9be5407eac20a7400d69b1b0b03bf7c045e47e4e011c466",
-         intel: "734568c70b477808fde678ef1b6fc8cdae45048eebe2c11b44d2893bbcec66f0"
+  version "0.7.2"
+  sha256 arm:   "e0cbf3969f1151b85eca4153ef70a778da80a85e3933bb40f1a725aac79674fc",
+         intel: "630ba6758b4e5131c34a6fa65026df8d5c86e07e3d2346c1283a944059a0aea3"
 
   url "https://github.com/Andacbasaran/LiteBox/releases/download/v#{version}/LiteBox-v#{version}-macOS-#{arch}.dmg"
   name "LiteBox"
